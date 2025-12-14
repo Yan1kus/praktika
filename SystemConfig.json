@@ -1,0 +1,81 @@
+{
+  "project": "Department Documentation Management System",
+  "version": "1.0",
+  "year": 2025,
+
+  "tech_stack": {
+    "language": "Python",
+    "gui_framework": "Tkinter",
+    "database": "MySQL (via PyMySQL)",
+    "image_library": "PIL (Pillow)",
+    "hashing": "hashlib (PBKDF2-HMAC-SHA256)"
+  },
+
+  "features": {
+    "authentication": {
+      "login": true,
+      "registration": true,
+      "captcha_puzzle": true,
+      "failed_attempts_protection": true,
+      "account_blocking": true
+    },
+
+    "user_roles": [
+      "Пользователь",
+      "Администратор"
+    ],
+
+    "user_module": {
+      "request_creation": true,
+      "request_editing": true,
+      "request_filtering": true,
+      "file_upload": true,
+      "request_status_tracking": true,
+      "comments_viewing": true
+    },
+
+    "admin_module": {
+      "request_processing": true,
+      "status_management": true,
+      "answer_management": true,
+      "user_blocking": true,
+      "user_unblocking": true,
+      "request_filtering": true,
+      "request_search": true,
+      "admin_logs": true
+    }
+  },
+
+  "database_structure": {
+    "tables_count": 5,
+    "tables": [
+      "users",
+      "request_types",
+      "requests",
+      "comments",
+      "admin_logs"
+    ],
+    "relations": "All tables are connected via foreign keys to ensure data integrity"
+  },
+
+  "file_management": {
+    "file_upload_directory": "uploads/",
+    "supported_files": "Any file type",
+    "file_binding": "Files are linked to requests via comments table"
+  },
+
+  "security": {
+    "password_storage": "Salted hash using PBKDF2",
+    "captcha": "Puzzle-based image captcha or math captcha fallback",
+    "account_lock": "Automatic lock after 3 failed login attempts"
+  },
+
+  "platform": {
+    "type": "Desktop application",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "internet_required": false
+  }
+}
